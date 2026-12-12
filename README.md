@@ -1,6 +1,6 @@
 # Olá, eu sou o Davi Boucinhas Ramos 👋
 
-**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvimento Web **
+**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvimento Web**
 
 Moro em São Paulo-SP e cursando ADS na Universidade de Mogi das Cruzes (3º período, formatura prevista para julho/2027). Estou em busca de **estágio ou vaga de desenvolvedor Jr.**, com maior interesse em desenvolvimento web.
 
