@@ -1,6 +1,6 @@
 # Olá, eu sou o Davi Boucinhas Ramos 👋
 
-**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvimento Web e Python**
+**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvimento Web **
 
 Moro em São Paulo-SP e cursando ADS na Universidade de Mogi das Cruzes (3º período, formatura prevista para julho/2027). Estou em busca de **estágio ou vaga de desenvolvedor Jr.**, com maior interesse em desenvolvimento web.
 
@@ -20,7 +20,7 @@ Atuo na área de engenharia industrial há mais de um ano, onde aprendi a resolv
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- **Linguagens:** Python, Java (em aprofundamento), JavaScript
+- **Linguagens:** Python, Java, JavaScript
 - **Back-end:** Spring Boot, MySQL
 - **Front-end:** HTML, CSS, JavaScript, Thymeleaf, React
 - **Ferramentas:** Git, GitHub, VS Code, Solidworks
